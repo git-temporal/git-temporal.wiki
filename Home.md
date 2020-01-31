@@ -1,0 +1,8 @@
+## Install
+Get the plugin from the [VS Code extension](https://marketplace.visualstudio.com/items?itemName=bee.git-temporal-vscode&ssr=false) from Visual Studio Marketplace.
+
+## Updates
+*MOVE IN PROGRESS*
+
+## Participate
+See [CONTRIBUTING.md](https://github.com/git-temporal/git-temporal/blob/master/CONTRIBUTING.md) for instructions on running the development version of git-temporal.
