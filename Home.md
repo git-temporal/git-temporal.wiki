@@ -10,7 +10,7 @@ Get the plugin from the [VS Code extension](https://marketplace.visualstudio.com
 - May 29, 2019
 - [Coming Soon - May 11, 2019](https://github.com/git-temporal/git-temporal/wiki/Coming-Soon)
 
-See: [CHANGELOG.md](https://github.com/git-temporal/git-temporal/blob/master/CHANGELOG.md)
+See: [CHANGELOG.md](https://github.com/git-temporal/git-temporal/blob/master/CHANGELOG.md) for automated updates starting with version 0.5.0.
 
 ## Participate
 See [CONTRIBUTING.md](https://github.com/git-temporal/git-temporal/blob/master/CONTRIBUTING.md) for instructions on running the development version of git-temporal.
