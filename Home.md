@@ -5,7 +5,7 @@ Get the plugin from the [VS Code extension](https://marketplace.visualstudio.com
 *MOVE IN PROGRESS*
 - [0.5.1 - January 19, 2020](https://github.com/git-temporal/git-temporal/wiki/Version-0.5.1)
 - [0.4.0 - January 9, 2020](https://github.com/git-temporal/git-temporal/wiki/Version-0.4.0)
-- [Coming Soon](https://github.com/git-temporal/git-temporal/wiki/Coming-Soon)
+- [Coming Soon - May 11, 2019](https://github.com/git-temporal/git-temporal/wiki/Coming-Soon)
 
 See: [CHANGELOG.md](https://github.com/git-temporal/git-temporal/blob/master/CHANGELOG.md)
 
